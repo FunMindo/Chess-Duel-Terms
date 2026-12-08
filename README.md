@@ -1,1 +1,1 @@
-# Chess-Duel-Terms
+# Chess-Terms
